@@ -76,6 +76,61 @@
 >
     Enquire on WhatsApp
 </a>
+<h2>Request a Fencing Quotation</h2>
+
+<form id="enquiryForm">
+
+    <label for="customerName">Customer Name: *</label><br>
+<input
+    type="text"
+    id="customerName"
+    placeholder="Enter your name"
+    required
+>
+<br><br>
+
+<label for="mobile">Mobile Number: *</label><br>
+<input
+    type="tel"
+    id="mobile"
+    placeholder="Enter 10-digit mobile number"
+    pattern="[0-9]{10}"
+    minlength="10"
+    maxlength="10"
+    inputmode="numeric"
+    title="Please enter a valid 10-digit mobile number"
+    required
+>
+<br><br>
+
+    <label for="location">Location:</label><br>
+    <input type="text" id="customerLocation" required>
+    <br><br>
+
+    <label for="length">Fencing Length (in feet):</label><br>
+    <input type="number" id="length" min="1" required>
+    <br><br>
+
+    <label for="stoneHeight">Stone Post Height:</label><br>
+    <select id="stoneHeight" required>
+        <option value="">Select height</option>
+        <option value="6 Feet">6 Feet</option>
+        <option value="7 Feet">7 Feet</option>
+    </select>
+    <br><br>
+
+    <label for="workType">Type of Work:</label><br>
+    <select id="workType" required>
+        <option value="">Select work type</option>
+        <option value="New Fencing">New Fencing</option>
+        <option value="Fencing Rework">Fencing Rework</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Send Enquiry</button>
+
+</form>
+<script src="script.js"></script>
  
 </body>
 </html>
